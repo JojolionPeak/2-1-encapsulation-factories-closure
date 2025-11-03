@@ -5,6 +5,9 @@ const friendsManager = {
   addFriend(newFriend) {
     this.friends.push(newFriend);
   },
+  removeFriend() {
+    this.friends(pop)
+  },
   printFriends() {
     this.friends.forEach((friend) => {
       console.log(`${this.username} is friends with ${friend}`);
